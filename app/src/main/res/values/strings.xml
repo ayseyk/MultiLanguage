@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name" translatable="false">language</string>
+    <string name="change_language_button_text">Dili Değiştir</string>
+    <string name="change_language_description">Dil değişme özelliğinin uygulandığı bir örnektir.</string>
+</resources>
